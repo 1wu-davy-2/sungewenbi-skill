@@ -1,5 +1,5 @@
 # CLAUDE
 
-This repo is the **sunge-wenbi** skill. When the user wants 孙哥文笔, 孙宇晨仿写, 六千字小作文, 推特体, Justin Sun style, or `/sunge-wenbi`, read `sunge-wenbi/SKILL.md` and follow it. Load `sunge-wenbi/references/` as that file directs.
+这是 **sunge-wenbi** skill 仓库。用户要求“孙哥文笔”“孙宇晨风格”“六千字小作文”“推特体”“Justin Sun style”、仿写/改写或 `/sunge-wenbi` 时，读取并遵守 `.claude/skills/sunge-wenbi/SKILL.md`。
 
-A project copy also lives at `.claude/skills/sunge-wenbi/`.
+项目副本由 `python scripts/sync_skill_copies.py` 从 `sunge-wenbi/` 同步。默认使用用户口吻；真实人物争议缺少来源时，按 skill 的 `clarify` 分支处理。

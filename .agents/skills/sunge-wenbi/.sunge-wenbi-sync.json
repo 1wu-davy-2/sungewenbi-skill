@@ -1,0 +1,13 @@
+{
+  "source": "sunge-wenbi",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/essay.md",
+    "references/examples.md",
+    "references/safety.md",
+    "references/sources.md",
+    "references/twitter.md",
+    "references/voice.md"
+  ]
+}

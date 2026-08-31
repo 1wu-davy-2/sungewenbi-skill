@@ -1,0 +1,6 @@
+interface:
+  display_name: "孙哥文笔"
+  short_description: "按公开修辞特征改写中文内容"
+  default_prompt: "使用 $sunge-wenbi，把下面内容按用户口吻改写；只在我明确要求时使用 sun-satire 戏仿模式。"
+policy:
+  allow_implicit_invocation: true
