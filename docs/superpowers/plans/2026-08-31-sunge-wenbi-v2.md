@@ -124,11 +124,11 @@ Expected: PASS with zero drift and machine-readable checks.
 
 Run: `git diff --check; git status --short`
 
-- [ ] **Step 2: Commit**
+- [x] **Step 2: Commit**
 
 Run: `git add -A; git commit -m "feat: harden sunge-wenbi skill for agent clients"`
 
-- [ ] **Step 3: Push and verify**
+- [x] **Step 3: Push and verify**
 
 Run: `git push origin main; git status --short --branch`
 
